@@ -1,0 +1,38 @@
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: manager-role
+rules:
+- apiGroups:
+  - ""
+  resources:
+  - events
+  verbs:
+  - get
+  - list
+  - watch
+- apiGroups:
+  - jetstorm.hadrian.io.hadrian.io
+  resources:
+  - eventbridges
+  - reasoners
+  verbs:
+  - get
+  - list
+  - watch
+- apiGroups:
+  - jetstorm.hadrian.io.hadrian.io
+  resources:
+  - eventbridges/status
+  - reasoners/status
+  verbs:
+  - get
+  - patch
+  - update
+- apiGroups:
+  - jetstorm.hadrian.io.hadrian.io
+  resources:
+  - reasoners/finalizers
+  verbs:
+  - update

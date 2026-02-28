@@ -1,0 +1,13 @@
+apiVersion: jetstorm.hadrian.io.hadrian.io/v1alpha1
+kind: Reasoner
+metadata:
+  labels:
+    app.kubernetes.io/name: jetstorm
+    app.kubernetes.io/managed-by: kustomize
+  name: reasoner-sample
+spec:
+  eventBridgeRef: eventbridge-sample
+  analyzers:
+    crashLoop: true
+    secretFailure: true
+    pvcIssue: true

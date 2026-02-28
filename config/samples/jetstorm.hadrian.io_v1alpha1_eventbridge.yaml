@@ -1,0 +1,11 @@
+apiVersion: jetstorm.hadrian.io.hadrian.io/v1alpha1
+kind: EventBridge
+metadata:
+  labels:
+    app.kubernetes.io/name: jetstorm
+    app.kubernetes.io/managed-by: kustomize
+  name: eventbridge-sample
+spec:
+  brokers:
+    - kafka-bootstrap.kafka.svc.cluster.local:9092
+  topic: jetstorm-events

@@ -1,0 +1,5 @@
+## Append samples of your project ##
+resources:
+- jetstorm.hadrian.io_v1alpha1_reasoner.yaml
+- jetstorm.hadrian.io_v1alpha1_eventbridge.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples
